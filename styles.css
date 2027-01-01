@@ -58,8 +58,8 @@ ul li {
     padding: 0 0.5em 0 0.5em ;
 }
 div > p {
-    margin-top: -12px ;
-    /* padding: 0 0.5em 0 0.5em ; */
+    margin-top: -14px ;
+    padding-bottom: 12px;
 }
 div > h3 {
     margin-top: 0px ;
